@@ -1,9 +1,7 @@
 name: watch
 
+# Automatic monitoring paused at the owner's request.
 on:
-  schedule:
-    # Every 15 minutes (UTC). GitHub does not guarantee exact timing.
-    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:

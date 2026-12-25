@@ -1,10 +1,7 @@
 name: keepalive
 
+# Keepalive paused while automatic ticket monitoring is stopped.
 on:
-  schedule:
-    # Monthly repository activity keeps scheduled workflows from being
-    # disabled after 60 days of inactivity.
-    - cron: "17 3 1 * *"
   workflow_dispatch:
 
 permissions:
